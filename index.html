@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/3607e5b0bb.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div id="header">
+    <div class="container">
+        <nav>
+            <h1><span>Port</span>folio</h1>
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-xmark fas" onclick="closemenu()"></i> 
+            </ul>
+            <i class="fa-regular fa-bars fas" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <h1>Mohammad Saif Ali Khan</h1>
+            <h2>I'm a 
+                <span style="--i:3" data-text="Frontend Developer">Frontend Developer</span>
+                <span style="--i:2" data-text="Web Developer">Web Developer</span>
+                <span style="--i:1" data-text="HTML Developer">HTML Developer</span>
+            </h2>
+            
+            </div>
+        </div>
+    </div>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="./images/coder.jpg" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title"> About Me</h1>
+                    <p>I am an enthusiastic and motivated Frontend Developer, recently graduated with a degree in Bsc from Veer Bahadur Singh Purvanchal University and recently pursuing in Mca from Jain University. I have a strong foundation in HTML, CSS, and JavaScript, and I am eager to apply my skills in creating dynamic and user-friendly web applications. During my studies, I completed several projects that allowed me to explore responsive design and best practices in web development. I am passionate about coding and enjoy collaborating with others to solve problems and bring ideas to life. I am excited to embark on my professional journey and contribute to innovative projects in a dynamic team environment.</p>
+                    <div class="tab-title">
+                        <p class="tab-links active-link" onclick="openTab('skills')">Skills</p>
+                        <p class="tab-links" onclick="openTab('experience')">Experience</p>
+                        <p class="tab-links" onclick="openTab('education')">Education</p>
+
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>HTML</span><br>Proficient in HTML for structuring content. </li>
+
+                            <li><span>CSS</span><br>CSS for styling and layout.</li>
+
+                            <li><span>JavaScript</span><br>Strong understanding of JavaScript for interactive elements and dynamic content.</li>
+
+                            <li><span>Tailwind CSS</span><br>Responsible for building beautiful, user-friendly, and responsive web interfaces Tailwind</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>JAN 2024 - APRIL 2024</span><br>Internship at Primewise Consulting</li>
+
+                       </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2021</span><br>BSC from Veer Bahadur Singh Purvanchal University.</li>
+
+                            <li><span>2024 - current </span><br>MCA from Jain University.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+<div>
+    <i class="fa-brands fa-uikit"></i>
+    <h2>User Interface (UI) Development</h2>
+    <p>Designing and implementing visually appealing interfaces that enhance user experience.</p>
+    <!-- <a href="#">learn more</a> -->
+</div>
+<div>
+    <i class="fa-brands fa-web-awesome"></i>
+    <h2>Responsive Web Design</h2>
+    <p>Ensuring that websites function well on various devices and screen sizes.</p>
+    <!-- <a href="#">learn more</a> -->
+</div>
+<div>
+    <i class="fa-solid fa-code"></i>
+    <h2>HTML/CSS Development</h2>
+    <p>Writing clean, semantic HTML and styling it with CSS to create the layout and design.</p>
+    <!-- <a href="#">learn more</a> -->
+</div>
+
+        </div>
+    </div>
+</div>
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="./images/ai2.jpg" alt="">
+                <div class="layer">
+                    <h3>Google Gimini Clone</h3>
+                    <p>Integrated with Google Gemini API for dynamic content retrieval.
+                        Optimized for different screen sizes and devices .
+                         Provides a conversational interface similar to the Google Gemini AI chatbot.</p>
+                    <a href="https://github.com/saifuddinkhhan/google-Gimini-Clone"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="./images/meal3.jpg" alt="">
+                <div class="layer">
+                    <h3>Meal App</h3>
+                    <p>The app seamlessly integrates with ”TheMealDB” API, allowing users to search for meals dynamically based on their
+                        input.
+                       The simple and intuitive interface includes an input field for meal searches and a responsive display of fetched meal
+                        information, enhancing the overall user experience.</p>
+                    <a href="https://mealdbappnawab.netlify.app/"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="./images/shoes2.jpg" alt="">
+                <div class="layer">
+                    <h3>Shoes Ecommerce</h3>
+                    <p>The app is designed to be user-friendly, with clear instructions and a simple, intuitive layout. 
+                         This app has four sections with home section,cart section,Apply coupons sections, Choose payment mode section .
+                         Easy-to-use shopping cart with options for saving items, applying discount codes, and streamlined checkout process.
+                        </p>
+                    <a href="https://shoes-ecommerce-websitenawab.netlify.app/"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+         </div>
+        <a href="https://github.com/saifuddinkhhan" class="btn">See more</a>
+    </div>
+</div>
+  <div id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p><i class="fa-solid fa-paper-plane"></i>Saif23081998@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i>7398662795</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/mohammad-saif-ali-khan-5301b8238/"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/saifuddinkhhan"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/saifsaan/"><i class="fa-brands fa-instagram"></i></a>
+
+            </div>
+            <a href="./images/New resume with new projects.pdf" download class="btn btn2">Download CV</a>
+        </div>
+        <div class="contact-right">
+            <form name="submit-to-google-sheet">
+                <input type="text" name="Name" placeholder="Your Name" required>
+                <input type="email" name="Email" placeholder="Your Email" required>
+                <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn btn2"><a href="mailto:saif23081998@gmail.com" >Submit</a></button>
+            </form>
+            <span id="msg"></span>
+        </div>
+      </div>   
+    </div>
+  </div>
+
+<script src="script.js"></script>
+<script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbzuKjcxF9IeYMYFPefAwgoh2oJuuldGnsmL641YihQhD_WIOqXVasZZouY2lcrf_ZcP/exec'
+    const form = document.forms['submit-to-google-sheet']
+    const msg = document.getElementById("msg")
+  
+    form.addEventListener('submit', e => {
+      e.preventDefault()
+      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(response =>{
+            msg.innerHTML = "Message sent successfully";
+            setTimeout(function(){
+                msg.innerHTML = ""
+            },5000);
+            form.reset();
+        })
+        .catch(error => console.error('Error!', error.message))
+    })
+  </script>
+</body>
+</html>
